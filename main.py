@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: gave the alarm a diplomat's excuse for surrendering.
 LINE = (
-    "I did ring at seven — you negotiated with me in your sleep, "
-    "won, and I respected the outcome of the talks."
+    "I rang at seven. You negotiated in your sleep, won, and I "
+    "honoured the peace treaty."
 )
 
 
